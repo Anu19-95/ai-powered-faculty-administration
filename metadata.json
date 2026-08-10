@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Faculty Administration System",
+  "description": "An enterprise web application for educational institutions that automates faculty administration, workload allocation, leave management, research tracking, analytics, and decision support using Google Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
